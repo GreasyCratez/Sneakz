@@ -1,0 +1,28 @@
+{
+  "name": "Sneakz",
+  "manufacturer": "GreasyCratez",
+  "version": "0.1.0",
+  "format": "vst2",
+  "kind": "effect",
+  "uid": "Snkz",
+  "numInputs": 2,
+  "numOutputs": 2,
+  "category": "Effect",
+  "shortName": "SNEAKZ",
+  "knobs": [
+    { "parameter": 2, "label": "A Length" },
+    { "parameter": 4, "label": "D Length" },
+    { "parameter": 6, "label": "Thresh" }
+  ],
+  "shiftKnobs": [
+    { "parameter": 1, "label": "A Curve" },
+    { "parameter": 3, "label": "D Curve" },
+    { "parameter": 5, "label": "Level" }
+  ],
+  "file32": "VST/sneakz-arm32.so",
+  "file64": "VST/sneakz-arm64.so",
+  "description": "An attack / decay envelope on a VCA, in stereo: turn a stab into a swell or a pad into a pluck. Length (10 ms to 6 s) and curve for each half, fired by your playing past a threshold, by hand or by the MPC's clock, or cycling as a tremolo of any shape. Linked, dual or side-to-side stereo, and a circuit-bent BENT page.",
+  "author": "GreasyCratez",
+  "url": "",
+  "license": "MIT"
+}

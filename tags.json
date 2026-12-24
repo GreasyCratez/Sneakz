@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "id": "sneakz",
+  "kind": "effect",
+  "style": "dynamics",
+  "family": "Dynamics",
+  "tags": ["envelope", "tremolo", "transient-shaper", "gate", "pedal-style", "circuit-bent"],
+  "clap": ["audio-effect", "transient-shaper", "tremolo", "gate", "stereo"],
+  "vst3": "Fx|Dynamics"
+}
